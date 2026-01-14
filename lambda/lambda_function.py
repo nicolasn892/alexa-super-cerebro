@@ -19,7 +19,6 @@ logger.setLevel(logging.INFO)
 # ==========================================
 
 # ATENÇÃO: Para rodar, substitua pela sua API Key do Google AI Studio.
-# NÃO suba sua chave real para repositórios públicos no GitHub.
 RAW_KEY = "INSIRA_SUA_CHAVE_GOOGLE_AQUI" 
 
 # Personalidade da Assistente (System Prompt)
